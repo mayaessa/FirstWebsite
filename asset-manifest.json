@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/FirstWebsite/static/css/main.edfd2365.css",
+    "main.js": "/FirstWebsite/static/js/main.a45bf7f9.js",
+    "static/js/453.c132774f.chunk.js": "/FirstWebsite/static/js/453.c132774f.chunk.js",
+    "static/media/team.png": "/FirstWebsite/static/media/team.35c3f4585e709e517c60.png",
+    "static/media/hero.png": "/FirstWebsite/static/media/hero.9eb2a25abc91f2fd0d1e.png",
+    "static/media/p2.png": "/FirstWebsite/static/media/p2.a1d0b65dbf02ba008dba.png",
+    "static/media/p1.png": "/FirstWebsite/static/media/p1.d95cb973bd6889f4cf44.png",
+    "static/media/p3.png": "/FirstWebsite/static/media/p3.6b15336ec1a83817128a.png",
+    "index.html": "/FirstWebsite/index.html",
+    "main.edfd2365.css.map": "/FirstWebsite/static/css/main.edfd2365.css.map",
+    "main.a45bf7f9.js.map": "/FirstWebsite/static/js/main.a45bf7f9.js.map",
+    "453.c132774f.chunk.js.map": "/FirstWebsite/static/js/453.c132774f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.edfd2365.css",
+    "static/js/main.a45bf7f9.js"
+  ]
+}
