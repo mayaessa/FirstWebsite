@@ -2,7 +2,7 @@ import heroImg from "../assets/hero.png";
 
  function Hero() {
   return (
-    <section className="hero " id="hero">
+    <section className="hero " id="hero" data-aos="fade-up">
 
       <div className="hero-content " >
 

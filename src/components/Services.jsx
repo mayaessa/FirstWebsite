@@ -42,12 +42,15 @@ const services = [
 
  function Services() {
  return (
-    <section className="services" id = "services">
+    <section className="services" id = "services"  data-aos="fade-up">
       <h2>Our Services</h2>
 
       <div className="service-grid">
         {services.map((s, i,color) => (
-          <div className="service-card" key={i}>
+          <div className="service-card" key={i}
+           data-aos="fade-up"
+           data-aos-delay={i * 150}
+          >
             <div className="icon"  style={{ color: s.color }}>{s.icon}</div>
             <h3>{s.title}</h3>
             <p>We provide high quality service for your business.</p>

@@ -1,6 +1,6 @@
  function Contact() {
   return (
-    <section className="contact" id = "contact">
+    <section className="contact" id = "contact"  data-aos="fade-left">
 
       <h2>
         Contact us for the service

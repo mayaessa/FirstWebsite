@@ -1,3 +1,4 @@
+
 *{
   margin:0;
   padding:0;
@@ -27,8 +28,16 @@ section{
     justify-content:space-between;
     align-items:center;
     background: #19191B;
+     z-index: 9999;
+}
+button{
+    transition: .3s;
 }
 
+button:hover{
+    transform: translateY(-3px);
+    opacity: .9;
+}
 
 .logo{
     font-size:28px;
@@ -46,6 +55,7 @@ section{
   font-size:20px;
   text-decoration: none;
   color: white;
+  cursor: pointer;
 
     
 }

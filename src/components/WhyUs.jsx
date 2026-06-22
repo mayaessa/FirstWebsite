@@ -1,7 +1,7 @@
 import Team from "../assets/team.png";
  function WhyUs() {
   return (
-    <section className="why-us" id = "about">
+    <section className="why-us" id = "about" data-aos="fade-right">
 
       <div className="why-header">
 

@@ -4,7 +4,7 @@ import p3 from "../assets/p3.png";
 
  function Portfolio() {
   return (
-    <section className="portfolio">
+    <section className="portfolio" data-aos="zoom-in">
 
       <h2>Our Awesome Portfolio</h2>
 
